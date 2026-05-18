@@ -1,0 +1,287 @@
+:root {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #020617;
+  color: #e2e8f0;
+}
+
+.login-page {
+  min-height: 100vh;
+  background: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #94a3b8;
+}
+
+.brand-mark {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #0f172a;
+  font-weight: 700;
+  background: linear-gradient(135deg, #38bdf8, #a855f7);
+}
+
+.brand-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #e5e7eb;
+}
+
+.brand-sub {
+  font-size: 12px;
+}
+
+.login-card {
+  width: 420px;
+  background: #fff;
+  color: #111827;
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-card h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.login-card p {
+  margin: 0 0 8px;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.login-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.login-card input {
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  padding: 0 10px;
+}
+
+.captcha-row {
+  display: flex;
+  gap: 8px;
+}
+
+.captcha-box {
+  height: 40px;
+  min-width: 92px;
+  display: grid;
+  place-items: center;
+  background: #e5e7eb;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.login-card button {
+  height: 42px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dashboard-page {
+  min-height: 100vh;
+  padding: 24px;
+  position: relative;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.header span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.cards-row {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.metric-card {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 12px 16px;
+}
+
+.metric-card .label {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.metric-card .value {
+  margin-top: 6px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.main-row {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.panel {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 14px;
+  min-height: 320px;
+  position: relative;
+}
+
+.panel h3 {
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+
+.chart-placeholder {
+  height: 240px;
+  border: 1px solid #0ea5e9;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #0ea5e955, #0ea5e900);
+}
+
+.api-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.api-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.app-selector-bar {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid #1f2937;
+  background: #0b1220;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 14px;
+}
+
+.app-selector-bar span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.app-selector-bar button {
+  border: 1px solid #334155;
+  border-radius: 999px;
+  padding: 4px 10px;
+  background: #111827;
+  color: #e2e8f0;
+  cursor: pointer;
+}
+
+.app-picker-modal {
+  position: absolute;
+  right: 14px;
+  bottom: 62px;
+  width: 220px;
+  border-radius: 12px;
+  border: 1px solid #1f2937;
+  background: #020617;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.modal-title {
+  color: #e5e7eb;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.app-picker-modal button {
+  text-align: left;
+  border: none;
+  background: transparent;
+  color: #cbd5e1;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.app-picker-modal button.active {
+  background: #0f172a;
+  color: #22c55e;
+}
+
+.user-info {
+  position: fixed;
+  right: 24px;
+  bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  color: #0f172a;
+  background: linear-gradient(135deg, #38bdf8, #a855f7);
+}
+

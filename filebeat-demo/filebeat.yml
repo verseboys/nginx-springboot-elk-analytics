@@ -1,0 +1,12 @@
+filebeat.inputs:
+  - type: log
+    enabled: true
+    paths:
+      - /var/log/nginx/access.log
+
+output.kafka:
+  hosts: ["kafka:9092"]
+  topic: "nginx-access-log"
+  codec.json:
+    pretty: false
+
